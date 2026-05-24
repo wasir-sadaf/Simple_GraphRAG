@@ -1,0 +1,7 @@
+langchain
+langchain-google-genai
+networkx
+numpy
+tqdm
+python-dotenv
+pypdf
